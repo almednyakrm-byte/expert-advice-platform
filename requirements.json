@@ -1,0 +1,41 @@
+{
+  "project_name": "منصة لتبادل الخبرات والاستشارة مع نظام دفع وتقييم",
+  "project_type": "consulting_platform",
+  "color_palette": "blue-500 and orange-300",
+  "modules": [
+    "consultants",
+    "clients",
+    "sessions"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_consultants",
+    "book_session",
+    "payment_gateway",
+    "review_session"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "login",
+      "register"
+    ],
+    "user": [
+      "index",
+      "list_consultants",
+      "book_session",
+      "payment_gateway",
+      "review_session"
+    ],
+    "admin": [
+      "index",
+      "list_consultants",
+      "list_clients",
+      "list_sessions",
+      "payment_gateway",
+      "review_session"
+    ]
+  }
+}
